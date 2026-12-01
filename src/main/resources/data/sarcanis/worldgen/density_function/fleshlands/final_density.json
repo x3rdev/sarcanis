@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": "sarcanis:fleshlands/weight",
+    "argument2": "sarcanis:fleshlands/terrain"
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": 1.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -1.0,
+        "argument2": "sarcanis:fleshlands/weight"
+      }
+    },
+    "argument2": {
+      "type": "lithostitched:wrapped_marker"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "sarcanis:block/flesh_grass_side",
+    "bottom": "sarcanis:block/flesh_grass_bottom",
+    "top": "sarcanis:block/flesh_grass_top"
+  }
+}

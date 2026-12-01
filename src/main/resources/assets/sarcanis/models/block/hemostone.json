@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "sarcanis:block/hemostone_top",
+    "side": "sarcanis:block/hemostone_side"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "sarcanis:block/living_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "sarcanis:block/living_log"
+    },
+    "axis=z": {
+      "model": "sarcanis:block/living_log_horizontal",
+      "x": 90
+    }
+  }
+}

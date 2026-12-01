@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "sarcanis:block/amniotic_chamber"
+    },
+    "facing=east": {
+      "model": "sarcanis:block/amniotic_chamber"
+    },
+    "facing=south": {
+      "model": "sarcanis:block/amniotic_chamber"
+    },
+    "facing=west": {
+      "model": "sarcanis:block/amniotic_chamber"
+    }
+  }
+}
