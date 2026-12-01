@@ -1,7 +1,7 @@
 package com.github.x3rdev.sarcanis.common.block;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
-import com.github.x3rdev.sarcanis.common.blockentity.IchorTreePartBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.IchorTreePartBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;

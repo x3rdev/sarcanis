@@ -7,6 +7,8 @@ import com.github.x3rdev.sarcanis.common.registry.BlockItemRegistry;
 import com.github.x3rdev.sarcanis.common.registry.BlockRegistry;
 import com.github.x3rdev.sarcanis.common.registry.EntityRegistry;
 import com.github.x3rdev.sarcanis.common.registry.FeatureRegistry;
+import com.github.x3rdev.sarcanis.common.registry.FluidRegistry;
+import com.github.x3rdev.sarcanis.common.registry.FluidTypeRegistry;
 import com.github.x3rdev.sarcanis.common.registry.ItemRegistry;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
@@ -31,11 +33,12 @@ public class Sarcanis {
         BlockEntityRegistry.BLOCK_ENTITY_TYPES.register(modEventBus);
         EntityRegistry.ENTITY_TYPES.register(modEventBus);
         FeatureRegistry.FEATURES.register(modEventBus);
+        FluidRegistry.FLUIDS.register(modEventBus);
+        FluidTypeRegistry.FLUID_TYPES.register(modEventBus);
         ItemRegistry.ITEMS.register(modEventBus);
         ItemRegistry.ModItemTab.CREATIVE_MODE_TABS.register(modEventBus);
 
         modEventBus.addListener(CommonEvents::createEntityAttributes);
-        modEventBus.addListener(CommonEvents::commonSetup);
         modEventBus.addListener(Networks::register);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);

@@ -24,13 +24,20 @@ repositories {
             includeGroup("net.tslat.smartbrainlib")
         }
     }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup("maven.modrinth")
+        }
+    }
     maven {
         name = "BlameJared (JEI)"
         url = "https://maven.blamejared.com/"
-    }
-    maven {
-        name = "Minecraft Forge (TerraBlender)"
-        url = "https://maven.minecraftforge.net/"
     }
 }
 
@@ -55,9 +62,9 @@ neoForge {
     runs {
         client {
             client()
-
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            programArgument "-Xmx2000M"
         }
 
         server {
@@ -122,8 +129,8 @@ dependencies {
     // SmartBrainLib
     implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-${minecraft_version}:${sbl_version}"
 
-    // TerraBlender
-    implementation "com.github.glitchfiend:TerraBlender-neoforge:${minecraft_version}-${terra_blender_version}"
+    // Lithostitched
+    implementation "maven.modrinth:lithostitched:${lithostitched_version}"
 
     // JEI
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
@@ -146,7 +153,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
                              mod_description        : mod_description,
                              geckolib_version_range : geckolib_version_range,
                              sbl_version_range      : sbl_version_range,
-                             terra_blender_version_range : terra_blender_version_range]
+                             lithostitched_version_range : lithostitched_version_range]
     inputs.properties replaceProperties
     expand replaceProperties
     from "src/main/templates"

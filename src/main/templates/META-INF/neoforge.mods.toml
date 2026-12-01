@@ -87,9 +87,9 @@ ordering = "NONE"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "terrablender"
+modId = "lithostitched"
 type = "required"
-versionRange = "${terra_blender_version_range}"
+versionRange = "${lithostitched_version_range}"
 ordering = "NONE"
 side = "BOTH"
 

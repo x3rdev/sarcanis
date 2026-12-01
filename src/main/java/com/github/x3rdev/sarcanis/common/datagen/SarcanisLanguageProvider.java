@@ -18,6 +18,18 @@ public class SarcanisLanguageProvider extends LanguageProvider {
         // Block
         addBlock(BlockRegistry.FLESH_BLOCK, "Flesh Block");
         addBlock(BlockRegistry.MEMBRANE_BLOCK, "Membrane Block");
+        addBlock(BlockRegistry.GUT_SPROUT, "Gut Sprout");
+        addBlock(BlockRegistry.ICHOR, "Ichor");
+        addBlock(BlockRegistry.FLESH_GRASS, "Flesh Grass");
+        addBlock(BlockRegistry.HEMOSTONE, "Hemostone");
+        addBlock(BlockRegistry.LIVING_LOG, "Living Log");
+        addBlock(BlockRegistry.INFECTED_BONE, "Infected Bone");
+        addBlock(BlockRegistry.TRABECULAR_BONE, "Trabecular Bone");
+        addBlock(BlockRegistry.AMNIOTIC_CONTAINER, "Amniotic Container");
+        addBlock(BlockRegistry.EYES_BLOCK_FLESH, "Flesh Eyes Block");
+        addBlock(BlockRegistry.EYES_BLOCK_STONE, "Stone Eyes Block");
+        addBlock(BlockRegistry.AMNIOTIC_CHAMBER, "Amniotic Chamber");
+        addBlock(BlockRegistry.BONE_CAULDRON, "Bone Cauldron");
         addBlock(BlockRegistry.ICHOR_TREE_TRUNK_BOTTOM, "Ichor Tree Trunk Bottom");
         addBlock(BlockRegistry.ICHOR_TREE_TRUNK_MIDDLE, "Ichor Tree Trunk Middle");
         addBlock(BlockRegistry.ICHOR_TREE_TRUNK_TOP, "Ichor Tree Trunk Top");
@@ -46,9 +58,12 @@ public class SarcanisLanguageProvider extends LanguageProvider {
         addItem(ItemRegistry.TWITCHING_LEG, "Twitching Leg");
         addItem(ItemRegistry.AMORPHOUS_FLESH, "Amorphous Flesh");
         addItem(ItemRegistry.COOKED_AMORPHOUS_FLESH, "Cooked Amorphous Flesh");
+        addItem(ItemRegistry.ICHOR_BUCKET, "Ichor Bucket");
         addItem(ItemRegistry.MOSQUITO_SPAWN_EGG, "Mosquito Spawn Egg");
         addItem(ItemRegistry.BIOPHAGE_SPAWN_EGG, "Biophage Spawn Egg");
         addItem(ItemRegistry.TEST_DAGGER, "Test Dagger");
+        addItem(ItemRegistry.FLESH_FISHING_ROD, "Flesh Fishing Rod");
+        addItem(ItemRegistry.FLESH_WRENCH, "Flesh Wrench");
 
         // Entity
         addEntityType(EntityRegistry.MOSQUITO, "Mosquito");

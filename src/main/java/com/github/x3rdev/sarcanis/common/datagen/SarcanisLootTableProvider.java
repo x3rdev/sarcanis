@@ -37,6 +37,16 @@ public class SarcanisLootTableProvider extends LootTableProvider {
         protected void generate() {
             dropSelf(BlockRegistry.FLESH_BLOCK.get());
             dropSelf(BlockRegistry.MEMBRANE_BLOCK.get());
+            dropSelf(BlockRegistry.GUT_SPROUT.get());
+            dropSelf(BlockRegistry.FLESH_GRASS.get());
+            dropSelf(BlockRegistry.HEMOSTONE.get());
+            dropSelf(BlockRegistry.LIVING_LOG.get());
+            dropSelf(BlockRegistry.INFECTED_BONE.get());
+            dropSelf(BlockRegistry.TRABECULAR_BONE.get());
+            dropSelf(BlockRegistry.AMNIOTIC_CONTAINER.get());
+            dropSelf(BlockRegistry.EYES_BLOCK_FLESH.get());
+            dropSelf(BlockRegistry.EYES_BLOCK_STONE.get());
+            dropSelf(BlockRegistry.AMNIOTIC_CHAMBER.get());
             dropSelf(BlockRegistry.PURIFIER_BLOCK.get());
             dropSelf(BlockRegistry.BONE_CAULDRON.get());
             dropSelf(BlockRegistry.ICHOR_TREE_TRUNK_BOTTOM.get());

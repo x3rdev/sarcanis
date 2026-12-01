@@ -1,6 +1,13 @@
-// 1.21.1	2026-10-18T12:07:29.1212436	Loot Tables
-41a86dddc130c3ed16c5fa6ae901be0e62af0c57 data/sarcanis/loot_table/blocks/bone_cauldron.json
+// 1.21.1	2026-11-28T13:46:28.5247776	Loot Tables
+16dfea1ac2408f04a73239e46e69f98b0783a0d7 data/sarcanis/loot_table/blocks/amniotic_chamber.json
+486061cbe427dd53cb4bbda7addc996f85b16c76 data/sarcanis/loot_table/blocks/amniotic_container.json
+8eea913361d2d23dcc783dd9dc93363c66923fe9 data/sarcanis/loot_table/blocks/bone_cauldron.json
+c8c5f57207855ba46ff152619579dd6462d46309 data/sarcanis/loot_table/blocks/eyes_block_flesh.json
+5bd742646773585e98f34df8258dd238653663c1 data/sarcanis/loot_table/blocks/eyes_block_stone.json
 4d1f5d852ac317f49972257de3380acba4dd3384 data/sarcanis/loot_table/blocks/flesh_block.json
+b4cf881b056984f9dffe81e53bd3020e519c6e86 data/sarcanis/loot_table/blocks/flesh_grass.json
+f5ef8a04460dd4955aefd7e5ddc506afe47c9915 data/sarcanis/loot_table/blocks/gut_sprout.json
+206328f385727a6fb70047ac34859fd5a18db95d data/sarcanis/loot_table/blocks/hemostone.json
 e6a134bb23f74c74da41fa66e6173db5ba0ca052 data/sarcanis/loot_table/blocks/ichor_tree_bulb.json
 d02b5aa21e0f0abb956b4f9e045e575bc805262c data/sarcanis/loot_table/blocks/ichor_tree_empty_producer.json
 07aa19d69aa69434e814303ab8b53c9968c745ab data/sarcanis/loot_table/blocks/ichor_tree_fertile_branch.json
@@ -12,5 +19,8 @@ a74f4b8d621b32b94efe67ac78ebda4399af0ab9 data/sarcanis/loot_table/blocks/ichor_t
 ea720ee328f4fe0539a10606f0b685d8e5152b38 data/sarcanis/loot_table/blocks/ichor_tree_trunk_middle.json
 696181dd0b78c731b0e7e655551a74c732e91f44 data/sarcanis/loot_table/blocks/ichor_tree_trunk_top.json
 f67eaa16c705c11bc1da830dd841b60855197353 data/sarcanis/loot_table/blocks/ichor_tree_vine.json
+8ef0373d9e94b1a7039352b0ab7cdab7497e2ffe data/sarcanis/loot_table/blocks/infected_bone.json
+443af6b5153847442697459622568bf6a010c040 data/sarcanis/loot_table/blocks/living_log.json
 6b5ab114ffd0e88db08d9ea4cccad1a6dfc83952 data/sarcanis/loot_table/blocks/membrane_block.json
 f09b03d13cc4ebd84d0fa145e3be8eb3c6523c77 data/sarcanis/loot_table/blocks/purifier_block.json
+ca277da1ead85041c328901c86a8a7cc020c41b6 data/sarcanis/loot_table/blocks/trabecular_bone.json

@@ -1,4 +1,4 @@
-package com.github.x3rdev.sarcanis.common.blockentity;
+package com.github.x3rdev.sarcanis.common.block_entity;
 
 import com.github.x3rdev.sarcanis.common.registry.BlockEntityRegistry;
 import net.minecraft.core.BlockPos;

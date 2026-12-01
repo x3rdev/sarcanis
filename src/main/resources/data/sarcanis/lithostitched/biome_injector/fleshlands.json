@@ -1,0 +1,12 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1500,
+  "targets": "minecraft:swamp",
+  "replacement": "sarcanis:fleshlands",
+  "parameters": {
+    "erosion": {
+      "min_inclusive": 0.55
+    }
+  }
+}

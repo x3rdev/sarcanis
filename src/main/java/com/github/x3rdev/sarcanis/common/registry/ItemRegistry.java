@@ -2,11 +2,15 @@ package com.github.x3rdev.sarcanis.common.registry;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
 import com.github.x3rdev.sarcanis.common.item.Dagger;
+import com.github.x3rdev.sarcanis.common.item.FleshFishingRod;
+import com.github.x3rdev.sarcanis.common.item.FleshWrench;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -48,9 +52,16 @@ public class ItemRegistry {
             () -> new DeferredSpawnEggItem(EntityRegistry.MOSQUITO, 0x4A1F1A, 0xD9822B, new Item.Properties()));
     public static final DeferredHolder<Item, Item> BIOPHAGE_SPAWN_EGG = ITEMS.register("biophage_spawn_egg",
             () -> new DeferredSpawnEggItem(EntityRegistry.BIOPHAGE, 0xE8C9A0, 0x7A1E1E, new Item.Properties()));
+    public static final DeferredHolder<Item, BucketItem> ICHOR_BUCKET = ITEMS.register("ichor_bucket",
+            () -> new BucketItem(FluidRegistry.ICHOR.get(), new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
 
     public static final DeferredHolder<Item, Dagger> TEST_DAGGER = ITEMS.register("test_dagger",
             () -> new Dagger(new Item.Properties(), 3, 15D, 10D));
+
+    public static final DeferredHolder<Item, FleshFishingRod> FLESH_FISHING_ROD = ITEMS.register("flesh_fishing_rod",
+            () -> new FleshFishingRod(new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item, FleshWrench> FLESH_WRENCH = ITEMS.register("flesh_wrench",
+            () -> new FleshWrench(new Item.Properties().stacksTo(1)));
 
     public static class ModItemTab {
 

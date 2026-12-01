@@ -18,5 +18,7 @@ public class SarcanisClient {
         IEventBus neoEventBus = NeoForge.EVENT_BUS;
 
         modEventBus.addListener(ClientEvents::registerRenderers);
+        modEventBus.addListener(ClientEvents::clientSetup);
+        modEventBus.addListener(ClientEvents::registerClientExtensions);
     }
 }

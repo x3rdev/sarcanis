@@ -2,7 +2,7 @@ package com.github.x3rdev.sarcanis.client.renderer;
 
 import com.github.x3rdev.sarcanis.client.model.IchorTreePartModel;
 import com.github.x3rdev.sarcanis.common.block.IchorTreePart;
-import com.github.x3rdev.sarcanis.common.blockentity.IchorTreePartBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.IchorTreePartBlockEntity;
 import com.github.x3rdev.sarcanis.common.registry.BlockRegistry;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.MultiBufferSource;

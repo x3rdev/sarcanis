@@ -1,9 +1,10 @@
 package com.github.x3rdev.sarcanis.common.registry;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
-import com.github.x3rdev.sarcanis.common.blockentity.BoneCauldronBlockEntity;
-import com.github.x3rdev.sarcanis.common.blockentity.IchorTreePartBlockEntity;
-import com.github.x3rdev.sarcanis.common.blockentity.PurifierBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.AmnioticChamberBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.BoneCauldronBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.IchorTreePartBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.PurifierBlockEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
@@ -41,6 +42,11 @@ public class BlockEntityRegistry {
                     BlockRegistry.ICHOR_TREE_FRUIT.get(),
                     BlockRegistry.ICHOR_TREE_VINE.get()
             ).build(null)
+    );
+
+    public static final Supplier<BlockEntityType<AmnioticChamberBlockEntity>> AMNIOTIC_CHAMBER = BLOCK_ENTITY_TYPES.register(
+            "amniotic_chamber",
+            () -> BlockEntityType.Builder.of(AmnioticChamberBlockEntity::new, BlockRegistry.AMNIOTIC_CHAMBER.get()).build(null)
     );
 
     // static method for use in Block classes overriding getTicker()

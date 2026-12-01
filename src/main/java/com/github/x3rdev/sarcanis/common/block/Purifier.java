@@ -1,6 +1,6 @@
 package com.github.x3rdev.sarcanis.common.block;
 
-import com.github.x3rdev.sarcanis.common.blockentity.PurifierBlockEntity;
+import com.github.x3rdev.sarcanis.common.block_entity.PurifierBlockEntity;
 import com.github.x3rdev.sarcanis.common.registry.BlockEntityRegistry;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
