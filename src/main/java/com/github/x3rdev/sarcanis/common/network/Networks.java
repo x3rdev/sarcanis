@@ -13,5 +13,15 @@ public class Networks {
                 DaggerTargetEntity.STREAM_CODEC,
                 DaggerTargetEntity::handleServerBoundPacket
         );
+        registrar.playToServer(
+                RailgunTargetEntity.TYPE,
+                RailgunTargetEntity.STREAM_CODEC,
+                RailgunTargetEntity::handleServerBoundPacket
+        );
+        registrar.playToClient(
+                ParticleBroadcast.TYPE,
+                ParticleBroadcast.STREAM_CODEC,
+                ParticleBroadcast::handleClientBoundPacket
+        );
     }
 }

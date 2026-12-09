@@ -16,13 +16,11 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 
-import java.util.ArrayList;
-import java.util.List;
 import java.util.UUID;
 
 public record DaggerTargetEntity(String targetUUID) implements CustomPacketPayload {
     public static final CustomPacketPayload.Type<DaggerTargetEntity> TYPE =
-            new CustomPacketPayload.Type<>(ResourceLocation.fromNamespaceAndPath(Sarcanis.MOD_ID, "target_entity_uuid"));
+            new CustomPacketPayload.Type<>(ResourceLocation.fromNamespaceAndPath(Sarcanis.MOD_ID, "dagger_target_entity_uuid"));
 
     public static final StreamCodec<ByteBuf, DaggerTargetEntity> STREAM_CODEC = StreamCodec.composite(
             ByteBufCodecs.STRING_UTF8,
