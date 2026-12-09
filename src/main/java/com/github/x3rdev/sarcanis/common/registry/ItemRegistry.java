@@ -4,6 +4,7 @@ import com.github.x3rdev.sarcanis.Sarcanis;
 import com.github.x3rdev.sarcanis.common.item.Dagger;
 import com.github.x3rdev.sarcanis.common.item.FleshFishingRod;
 import com.github.x3rdev.sarcanis.common.item.FleshWrench;
+import com.github.x3rdev.sarcanis.common.item.IchorRailgun;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
@@ -57,6 +58,8 @@ public class ItemRegistry {
 
     public static final DeferredHolder<Item, Dagger> TEST_DAGGER = ITEMS.register("test_dagger",
             () -> new Dagger(new Item.Properties(), 3, 15D, 10D));
+    public static final DeferredHolder<Item, IchorRailgun> ICHOR_RAILGUN = ITEMS.register("ichor_railgun", () ->
+            new IchorRailgun(new Item.Properties()));
 
     public static final DeferredHolder<Item, FleshFishingRod> FLESH_FISHING_ROD = ITEMS.register("flesh_fishing_rod",
             () -> new FleshFishingRod(new Item.Properties().stacksTo(1)));
