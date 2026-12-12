@@ -28,7 +28,7 @@
 | Flesh halberd | ⬜ | ⬜ | Melee weapon |
 | Flesh lance | ⬜ | ⬜ | Melee weapon |
 | Flesh guitar | ⬜ | ⬜ | Ranged weapon; only works paired with Living amplifiers (up to two) |
-| Bio-cannon | ⬜ | ⬜ | Ranged weapon shooting bioplasma clots |
+| Bio-cannon | ✅ | ⬜ | Ranged weapon shooting bioplasma clots |
 | Flesh shield | ⬜ | ⬜ | |
 | Flesh armor | ⬜ | ⬜ | Armor made of flesh and bones |
 | Amniotic backpack | ⬜ | ⬜ | Lets the player store gear during long travels |
