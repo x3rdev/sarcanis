@@ -1,10 +1,7 @@
 package com.github.x3rdev.sarcanis.common.registry;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
-import com.github.x3rdev.sarcanis.common.item.Dagger;
-import com.github.x3rdev.sarcanis.common.item.FleshFishingRod;
-import com.github.x3rdev.sarcanis.common.item.FleshWrench;
-import com.github.x3rdev.sarcanis.common.item.IchorRailgun;
+import com.github.x3rdev.sarcanis.common.item.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
@@ -57,9 +54,13 @@ public class ItemRegistry {
             () -> new BucketItem(FluidRegistry.ICHOR.get(), new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
 
     public static final DeferredHolder<Item, Dagger> TEST_DAGGER = ITEMS.register("test_dagger",
-            () -> new Dagger(new Item.Properties(), 3, 15D, 10D));
+            () -> new Dagger(new Item.Properties().stacksTo(1), 3, 15D, 10D));
     public static final DeferredHolder<Item, IchorRailgun> ICHOR_RAILGUN = ITEMS.register("ichor_railgun", () ->
-            new IchorRailgun(new Item.Properties()));
+            new IchorRailgun(new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item, Bioplasma> BIOPLASMA = ITEMS.register("bioplasma", () ->
+            new Bioplasma(new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item, Item> BIOPLASMA_AMMO = ITEMS.register("bioplasma_ammo", () ->
+            new Item(new Item.Properties()));
 
     public static final DeferredHolder<Item, FleshFishingRod> FLESH_FISHING_ROD = ITEMS.register("flesh_fishing_rod",
             () -> new FleshFishingRod(new Item.Properties().stacksTo(1)));

@@ -4,6 +4,7 @@ import com.github.x3rdev.sarcanis.Sarcanis;
 import com.github.x3rdev.sarcanis.common.entity.Biophage;
 import com.github.x3rdev.sarcanis.common.entity.DaggerEntity;
 import com.github.x3rdev.sarcanis.common.entity.Mosquito;
+import com.github.x3rdev.sarcanis.common.entity.projectile.BioplasmaProjectile;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
@@ -30,4 +31,9 @@ public class EntityRegistry {
                     .sized(0.5f, 0.5f)
                     .build("dagger_entity")
     );
+
+    public static final DeferredHolder<EntityType<?>, EntityType<BioplasmaProjectile>> PROJECTILE_BIOPLASMA = ENTITY_TYPES.register("projectile_bioplasma",
+            () -> EntityType.Builder.<BioplasmaProjectile>of(BioplasmaProjectile::new, MobCategory.MISC)
+                    .sized(0.25f, 0.25f)
+                    .build("projectile_bioplasma"));
 }

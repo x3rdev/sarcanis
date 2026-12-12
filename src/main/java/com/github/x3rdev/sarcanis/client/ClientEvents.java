@@ -1,11 +1,7 @@
 package com.github.x3rdev.sarcanis.client;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
-import com.github.x3rdev.sarcanis.client.renderer.AmnioticChamberRenderer;
-import com.github.x3rdev.sarcanis.client.renderer.BiophageRenderer;
-import com.github.x3rdev.sarcanis.client.renderer.DaggerEntityRenderer;
-import com.github.x3rdev.sarcanis.client.renderer.IchorTreePartRenderer;
-import com.github.x3rdev.sarcanis.client.renderer.MosquitoRenderer;
+import com.github.x3rdev.sarcanis.client.renderer.*;
 import com.github.x3rdev.sarcanis.common.registry.BlockEntityRegistry;
 import com.github.x3rdev.sarcanis.common.registry.EntityRegistry;
 import com.github.x3rdev.sarcanis.common.registry.FluidRegistry;
@@ -33,6 +29,8 @@ public class ClientEvents {
         event.registerEntityRenderer(EntityRegistry.MOSQUITO.get(), MosquitoRenderer::new);
         event.registerEntityRenderer(EntityRegistry.BIOPHAGE.get(), BiophageRenderer::new);
         event.registerEntityRenderer(EntityRegistry.DAGGER_ENTITY.get(), DaggerEntityRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.PROJECTILE_BIOPLASMA.get(), BioplasmaProjectileRenderer::new);
+
         event.registerBlockEntityRenderer(BlockEntityRegistry.ICHOR_TREE_PART.get(), IchorTreePartRenderer::new);
         event.registerBlockEntityRenderer(BlockEntityRegistry.AMNIOTIC_CHAMBER.get(), AmnioticChamberRenderer::new);
     }
