@@ -26,7 +26,7 @@
 | Bone syringe | ⬜ | ⬜ | Main mod tool. Draws up liquids (player's blood, Ichor) and injects them into something, including the player. |
 | Centipede greatsword | ⬜ | ⬜ | Melee weapon |
 | Flesh halberd | ⬜ | ⬜ | Melee weapon |
-| Flesh lance | ⬜ | ⬜ | Melee weapon |
+| Flesh lance | ✅ | ⬜ | Melee weapon |
 | Flesh guitar | ⬜ | ⬜ | Ranged weapon; only works paired with Living amplifiers (up to two) |
 | Bio-cannon | ✅ | ⬜ | Ranged weapon shooting bioplasma clots |
 | Flesh shield | ⬜ | ⬜ | |
