@@ -1,4 +1,4 @@
-package com.github.x3rdev.sarcanis.client.model;
+package com.github.x3rdev.sarcanis.client.model.item;
 
 import com.github.x3rdev.sarcanis.Sarcanis;
 import com.github.x3rdev.sarcanis.common.item.Bioplasma;

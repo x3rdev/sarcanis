@@ -1,6 +1,6 @@
 package com.github.x3rdev.sarcanis.client.renderer;
 
-import com.github.x3rdev.sarcanis.client.model.BioplasmaModel;
+import com.github.x3rdev.sarcanis.client.model.item.BioplasmaModel;
 import com.github.x3rdev.sarcanis.common.item.Bioplasma;
 import software.bernie.geckolib.renderer.GeoItemRenderer;
 

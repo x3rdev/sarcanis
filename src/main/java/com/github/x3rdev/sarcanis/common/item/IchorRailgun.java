@@ -34,7 +34,7 @@ public class IchorRailgun extends Item {
         Vec3 pos2 = Vec3.ZERO;
         Minecraft instance = Minecraft.getInstance();
         float delta = instance.getTimer().getGameTimeDeltaTicks();
-        HitResult hitResult = RayCastPicker.unboundedRayCast(instance.player, delta, instance.getCameraEntity(), RAILGUN_RANGE);
+        HitResult hitResult = RayCastPicker.unboundedHitCast(instance.player, delta, instance.getCameraEntity(), RAILGUN_RANGE);
         if (hitResult instanceof EntityHitResult result) {
             Entity entity = result.getEntity();
             if (entity instanceof LivingEntity) entityUUID = entity.getUUID().toString();
