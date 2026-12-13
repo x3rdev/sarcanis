@@ -48,7 +48,7 @@ public class Dagger extends Item {
 
         Minecraft instance = Minecraft.getInstance();
         float delta = instance.getTimer().getGameTimeDeltaTicks();
-        HitResult hitResult = RayCastPicker.unboundedRayCast(instance.player, delta, instance.getCameraEntity(), this.dashRange);
+        HitResult hitResult = RayCastPicker.unboundedHitCast(instance.player, delta, instance.getCameraEntity(), this.dashRange);
         if (hitResult instanceof EntityHitResult result) {
             Entity entity = result.getEntity();
             if (isValidTarget(entity)) {
@@ -78,7 +78,7 @@ public class Dagger extends Item {
             Minecraft instance = Minecraft.getInstance();
             long tick = instance.player.tickCount;
             float delta = instance.getTimer().getGameTimeDeltaTicks();
-            HitResult hitResult = RayCastPicker.unboundedRayCast(instance.player, delta, instance.getCameraEntity(), this.dashRange);
+            HitResult hitResult = RayCastPicker.unboundedHitCast(instance.player, delta, instance.getCameraEntity(), this.dashRange);
             if (hitResult instanceof EntityHitResult result && result.getEntity() instanceof LivingEntity livingEntity) {
                 // number of particles in the ring
                 int iMax = 20;

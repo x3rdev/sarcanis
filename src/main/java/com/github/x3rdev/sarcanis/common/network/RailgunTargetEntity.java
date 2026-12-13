@@ -76,6 +76,6 @@ public record RailgunTargetEntity(String targetUUID, Vector3f targetPos) impleme
 
     // might want to move hitscan logic to server-side later on
     private HitResult validateTarget(Player player, Entity cameraEntity, float delta) {
-        return RayCastPicker.unboundedRayCast(player, delta, cameraEntity, IchorRailgun.RAILGUN_RANGE);
+        return RayCastPicker.unboundedHitCast(player, delta, cameraEntity, IchorRailgun.RAILGUN_RANGE);
     }
 }

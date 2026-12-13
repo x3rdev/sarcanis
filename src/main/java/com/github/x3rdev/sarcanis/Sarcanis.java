@@ -1,6 +1,7 @@
 package com.github.x3rdev.sarcanis;
 
 import com.github.x3rdev.sarcanis.common.CommonEvents;
+import com.github.x3rdev.sarcanis.common.events.SarcanisEvents;
 import com.github.x3rdev.sarcanis.common.network.Networks;
 import com.github.x3rdev.sarcanis.common.registry.BlockEntityRegistry;
 import com.github.x3rdev.sarcanis.common.registry.BlockItemRegistry;
@@ -24,7 +25,7 @@ public class Sarcanis {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public Sarcanis(ModContainer modContainer) {
-        Sarcanis.LOGGER.info("Initializing sarcanis");
+        Sarcanis.LOGGER.info("Initializing Sarcanis");
         IEventBus modEventBus = modContainer.getEventBus();
         IEventBus neoEventBus = NeoForge.EVENT_BUS;
 
@@ -40,6 +41,7 @@ public class Sarcanis {
 
         modEventBus.addListener(CommonEvents::createEntityAttributes);
         modEventBus.addListener(Networks::register);
+        neoEventBus.addListener(SarcanisEvents::onPlayerTick);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }

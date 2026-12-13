@@ -61,6 +61,8 @@ public class ItemRegistry {
             new Bioplasma(new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item, Item> BIOPLASMA_AMMO = ITEMS.register("bioplasma_ammo", () ->
             new Item(new Item.Properties()));
+    public static final DeferredHolder<Item, FleshLance> FLESH_LANCE = ITEMS.register("flesh_lance",
+            () -> new FleshLance(new Item.Properties().stacksTo(1).attributes(FleshLance.createAttributes())));
 
     public static final DeferredHolder<Item, FleshFishingRod> FLESH_FISHING_ROD = ITEMS.register("flesh_fishing_rod",
             () -> new FleshFishingRod(new Item.Properties().stacksTo(1)));

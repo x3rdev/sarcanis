@@ -18,6 +18,11 @@ public class Networks {
                 RailgunTargetEntity.STREAM_CODEC,
                 RailgunTargetEntity::handleServerBoundPacket
         );
+        registrar.playToServer(
+                FleshLanceAttackScan.TYPE,
+                FleshLanceAttackScan.STREAM_CODEC,
+                FleshLanceAttackScan::handleServerBoundPacket
+        );
         registrar.playToClient(
                 ParticleBroadcast.TYPE,
                 ParticleBroadcast.STREAM_CODEC,

@@ -9,11 +9,19 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.*;
 
 public class RayCastPicker {
-    public static HitResult unboundedRayCast(Player player, float partialTicks, Entity cameraEntity, double castRange) {
+    public static HitResult unboundedHitCast(Player player, float partialTicks, Entity cameraEntity, double castRange) {
+        return unboundedRayCast(player, partialTicks, cameraEntity, castRange, ClipContext.Block.COLLIDER);
+    }
+
+    public static HitResult unboundedSelectCast(Player player, float partialTicks, Entity cameraEntity, double castRange) {
+        return unboundedRayCast(player, partialTicks, cameraEntity, castRange, ClipContext.Block.OUTLINE);
+    }
+
+    public static HitResult unboundedRayCast(Player player, float partialTicks, Entity cameraEntity, double castRange, ClipContext.Block clipContext) {
         Level level = player.level();
         Vec3 pos1 = player.getEyePosition(partialTicks);
         Vec3 pos2 = pos1.add(player.getViewVector(partialTicks).scale(castRange));
-        BlockHitResult blockRayCast = level.clip(new ClipContext(pos1, pos2,  ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, player));
+        BlockHitResult blockRayCast = level.clip(new ClipContext(pos1, pos2,  clipContext, ClipContext.Fluid.NONE, player));
         EntityHitResult entityRayCast = pick(cameraEntity, player.blockInteractionRange(), castRange, partialTicks);
         Vec3 blockDistance = blockRayCast.getLocation().subtract(pos1);
         Vec3 entityDistance = entityRayCast == null ? new Vec3(castRange + 1, 0, 0) : entityRayCast.getLocation().subtract(pos1);
